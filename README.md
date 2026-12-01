@@ -17,3 +17,15 @@ Official smart contracts, technical whitepapers, and brand assets for **Tenter U
 - Smart contracts: `TenterUSD.sol`, `TenterUSDProxy.sol`, `TenterPSM_V3.sol`, `TenterStaking.sol`, `TNUSDCrossChainRouter.sol`, `TNUSDPaymaster.sol`, `TNUSDSpokeRouter.sol`
 - Technical whitepapers (English and Spanish PDFs)
 - Brand asset: `logo.png`
+
+## SDK & ABI Artifacts (npm / GitMyABI)
+
+External integrators, market makers, and liquidity providers can install the verified ABI artifacts directly via npm without cloning the full repository:
+
+- **GitMyABI Portal:** [https://gitmyabi.com/teams/etherscan/projects/tnusd-5cf4d0f6](https://gitmyabi.com/teams/etherscan/projects/tnusd-5cf4d0f6)
+- **npm Package:** `@gitmyabi/tnusd@latest`
+
+### Installation
+
+```bash
+npm install @gitmyabi/tnusd@latest
