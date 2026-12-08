@@ -29,3 +29,16 @@ External integrators, market makers, and liquidity providers can install the ver
 
 ```bash
 npm install @gitmyabi/tnusd@latest
+
+## TNUSDPaymasterV2 Deployments
+
+| Network | Chain ID | Paymaster V2 Address |
+| :--- | :---: | :--- |
+| BSC | 56 | `0xCEdcC8d59f8F5914f656Aec8E8992c91B4090788` |
+| Base | 8453 | `0x82fca2524859d39Ff6b61c31b3AfdD9B228eA481` |
+| Ethereum | 1 | `0x810Fd7142fb12486e7B17f83B93169858Fa90C54` |
+| Robinhood | 4663 | `0x6598cC92ce5a951341f70bF1E8087EABdb211153` |
+| Avalanche | 43114 | `0x12Dd69D3fa53FE04954AC9Ce72034C05F6eB46a9` |
+| Arbitrum | 42161 | `0x612cEF4362545aB084eeB410Fdc60C7fe50b5d24` |
+| Optimism | 10 | `0x2411F3934A9423b5EFa30B523aEEBc099a40A293` |
+| Polygon | 137 | `0x801Ab654049E506d60D01c22143961DAd4188c83` |
