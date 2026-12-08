@@ -13,8 +13,23 @@ Official smart contracts, technical whitepapers, and brand assets for **Tenter U
 - **Supported Networks:** BSC, Polygon, Base, Arbitrum, Optimism, Avalanche, Ethereum, and Robinhood.
 - **Registration:** FinCEN MSB BSA ID `31000322060808` (Tracking ID `MRX26-00002155`).
 
+## TNUSDPaymasterV2 Deployments
+
+ERC-4337 Paymaster (`Tenter Paymaster`) contracts sponsoring gas fees settled in `TNUSD`. Administered by the Safe multisig (`0x6276574099716b9be687db1eB9A5005fe28F380e`).
+
+| Network | Chain ID | Paymaster V2 Address |
+| :--- | :---: | :--- |
+| BSC | 56 | `0xCEdcC8d59f8F5914f656Aec8E8992c91B4090788` |
+| Base | 8453 | `0x82fca2524859d39Ff6b61c31b3AfdD9B228eA481` |
+| Ethereum | 1 | `0x810Fd7142fb12486e7B17f83B93169858Fa90C54` |
+| Robinhood | 4663 | `0x6598cC92ce5a951341f70bF1E8087EABdb211153` |
+| Avalanche | 43114 | `0x12Dd69D3fa53FE04954AC9Ce72034C05F6eB46a9` |
+| Arbitrum | 42161 | `0x612cEF4362545aB084eeB410Fdc60C7fe50b5d24` |
+| Optimism | 10 | `0x2411F3934A9423b5EFa30B523aEEBc099a40A293` |
+| Polygon | 137 | `0x801Ab654049E506d60D01c22143961DAd4188c83` |
+
 ## Repository Contents
-- Smart contracts: `TenterUSD.sol`, `TenterUSDProxy.sol`, `TenterPSM_V3.sol`, `TenterStaking.sol`, `TNUSDCrossChainRouter.sol`, `TNUSDPaymaster.sol`, `TNUSDSpokeRouter.sol`
+- Smart contracts: `TenterUSD.sol`, `TenterUSDProxy.sol`, `TenterPSM_V3.sol`, `TenterStaking.sol`, `TNUSDCrossChainRouter.sol`, `TNUSDPaymaster.sol`, `TNUSDPaymasterV2.sol`, `TNUSDSpokeRouter.sol`
 - Technical whitepapers (English and Spanish PDFs)
 - Brand asset: `logo.png`
 
@@ -29,16 +44,5 @@ External integrators, market makers, and liquidity providers can install the ver
 
 ```bash
 npm install @gitmyabi/tnusd@latest
+```
 
-## TNUSDPaymasterV2 Deployments
-
-| Network | Chain ID | Paymaster V2 Address |
-| :--- | :---: | :--- |
-| BSC | 56 | `0xCEdcC8d59f8F5914f656Aec8E8992c91B4090788` |
-| Base | 8453 | `0x82fca2524859d39Ff6b61c31b3AfdD9B228eA481` |
-| Ethereum | 1 | `0x810Fd7142fb12486e7B17f83B93169858Fa90C54` |
-| Robinhood | 4663 | `0x6598cC92ce5a951341f70bF1E8087EABdb211153` |
-| Avalanche | 43114 | `0x12Dd69D3fa53FE04954AC9Ce72034C05F6eB46a9` |
-| Arbitrum | 42161 | `0x612cEF4362545aB084eeB410Fdc60C7fe50b5d24` |
-| Optimism | 10 | `0x2411F3934A9423b5EFa30B523aEEBc099a40A293` |
-| Polygon | 137 | `0x801Ab654049E506d60D01c22143961DAd4188c83` |
